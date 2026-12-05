@@ -54,6 +54,7 @@ I created a fork, cloned the repository, used GitHub Desktop, created a commit, 
 I learned how to use AI tools, manage files, work with GitHub, read Markdown files, analyse spreadsheets and handle business data safely.
 
 I also learned that AI workers should perform repetitive tasks while humans verify results and control sensitive decisions.
+Tested both Claude and ChatGPT using customer data. Both identified the same four customers with credit limits greater than $10,000.
 
 ### What was difficult, and how did I overcome it?
 
