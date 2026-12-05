@@ -8,16 +8,17 @@ I am following the Free Route initially. I will use ordinary Claude chats instea
 
 ## 2. Readiness Results
 
-| Check | Status | Evidence / Notes |
+| Check | Passed? | What I read |
 |---|---|---|
-| AI tools | In Progress | Tested Claude by analysing customer data. ChatGPT test is still outstanding. |
-| Files, folders and ZIPs | Completed | Located folders, created a ZIP file, extracted it and checked the extracted files. |
-| GitHub Desktop | Completed | Installed GitHub Desktop, signed in, forked and cloned the repository. |
-| Markdown | Completed | Practised headings, bold text, tables and bullet lists. |
-| Spreadsheets | Completed | Filtered invoices, identified a disputed invoice and calculated the total of filtered records. |
-| Data safety | Completed | Understood data minimization, confidential information and human approval for sensitive actions. |
-| Claude Project | Skipped | Following the Free Route. Using ordinary Claude chats instead. |
+| 1. The two AI apps | Yes | No additional reading; passed the practical test in Claude and ChatGPT. |
+| 2. Files, folders and ZIP files | Yes | No additional reading; completed the practical exercise. |
+| 3. GitHub Desktop | Yes | No additional reading; completed commit, tag and push. |
+| 4. Reading Markdown | Yes | No additional reading; completed the Markdown exercises. |
+| 5. Spreadsheets | Yes | No additional reading; completed filtering and calculation exercises. |
+| 6. Keeping data safe | Yes | No additional reading; completed all three safety scenarios. |
+| 7. Working in a Claude project | Skipped — Free route | Free route, no project. |
 
+**Selected route:** Free Route
 ## 3. Data Safety Learnings
 
 I learned the following important principles:
