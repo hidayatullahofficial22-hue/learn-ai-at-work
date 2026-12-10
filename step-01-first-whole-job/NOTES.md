@@ -16,6 +16,7 @@ I completed the payment-reconciliation job using Claude. I did not repeat the jo
 To perform the same job in ChatGPT, I would provide:
 
 **Required source files:**
+
 - `payments-week-44.csv`
 - `invoices.csv`
 - `customers.csv`
@@ -27,6 +28,7 @@ To perform the same job in ChatGPT, I would provide:
 I would provide ChatGPT with the same whole-job brief used in Claude. It must follow Copperleaf's policies, match payments using the customer name, invoice reference and exact outstanding amount, and never apply an unmatched payment by guesswork.
 
 **Expected deliverables:**
+
 1. `payment-matches.csv`
 2. `summary-for-rosa.md`
 
@@ -57,15 +59,13 @@ Approximately **6–7 hours**.
 
 - Score: **6/10**
 - Percentage: **60%**
+- Only the overall score (6/10) was recorded. Domain-level scores were not retained, so a domain-specific rereading plan could not be prepared.
 
 ## 6. My Reflection
 
 1. I learned that AI workers are not limited to personal tasks. We can also use them to perform real business jobs, such as payment reconciliation, data analysis and preparing reports.
-
 2. I learned that we must verify an AI worker's output because AI can make mistakes or misunderstand information. We should check its work instead of blindly trusting it.
-
 3. I learned that AI workers can handle many routine business tasks, allowing humans to focus on supervision, exceptions, important decisions and approvals. Humans remain responsible for the final outcome.
-
 4. I also learned that company policies, data privacy and security rules must be followed when giving AI workers access to business information.
 
 ## 7. Important Data-Handling Lesson
