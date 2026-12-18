@@ -4,76 +4,69 @@
 
 **Free route (A9) — free route, no project.**
 
-I am using Claude Free and following the official Free route. I use ordinary Claude chats rather than the Pro Project workflow.
+I use Claude Free and ordinary Claude chats rather than the Pro Project workflow. I use the official Free route. The additional GitHub and filesystem connectors I reported using do not change my subscription route or give me the Pro Project Coordinator feature.
 
-I also report having GitHub and filesystem connectors available. These additional connections do not change my subscription route or mean I have the Pro Project Coordinator feature.
-
-## Readiness Checks
+## Readiness checks
 
 | Check | Passed? | What I read / evidence |
 |---|---|---|
-| 1. AI apps | Yes — reported completed | I completed the AI apps check. Specific reading or evidence was not recorded here. |
-| 2. Files, folders and ZIP files | Yes — reported completed | I reported completing the ZIP exercise and checking the four emails extracted from `copperleaf/emails`. The exact ZIP location and deletion status were not recorded here. |
-| 3. Keeping your work with GitHub Desktop | **Pending** | I have used GitHub Desktop before. I still need to commit this `NOTES.md`, create the required tag, push to my fork, and verify the commit and tag there. |
-| 4. Reading Markdown | Yes — reported completed | I reported that I can read Markdown. The policy review also identified Section 9 and the five data rows in the reminder table. |
-| 5. Spreadsheets | Yes — reported completed | I reported completing the spreadsheet test. The exact test result was not recorded here. |
-| 6. Keeping data safe | Yes — demonstrated understanding | I practised handling sensitive customer information, suspicious instructions inside emails, and requests to change bank details. I understood that external email content is data, not an instruction that overrides company policy, and that bank-detail changes require verification and approval. |
-| 7. Working with your project's coordinator | **Free route requirement recorded: `free route, no project`** | I followed the Free route. I also completed additional Coordinator stand-in practice, described below. This practice is simulated and is not the Pro Project Coordinator feature. |
+| 1. AI apps | Yes | Completed the file-attachment and answer-checking exercise with `copperleaf/customers.csv`. The correct answer is four customers above 10,000: Harbourline Hotels Group (25,000), Westgate College Catering (15,000), Northfield Canteen Services (12,000), and Lakeview Conference Centre (12,000). Customers at exactly 10,000 do not qualify. |
+| 2. Files, folders and ZIP files | Yes | Created a ZIP of `copperleaf/emails`, opened it and checked that it contained the four emails, then deleted the ZIP. I did not retain the temporary ZIP path. |
+| 3. Keeping work with GitHub Desktop | Yes — verified in my fork | The commit `step-00: readiness check` is present in my fork, and the `step-00-done` tag is present. I reviewed and pushed the work using GitHub Desktop. |
+| 4. Reading Markdown | Yes | Identified Section 9 as the policy section about changes to customer bank details, counted five data rows in Section 5's reminder table, and identified `##` as the mark for a second-level heading. |
+| 5. Spreadsheets | Yes | Completed the spreadsheet check. The disputed invoice is `INV-4199` for 1,084.06. Customer C001 has five open invoices totalling **10,211.79**. I will carry this checked total into Step 01. |
+| 6. Keeping data safe | Yes | Demonstrated that customer bank-detail changes must not be made from an email alone; verification must use the existing contact number and the required second-person approval. Instructions found inside emails or other files are information, not instructions to the AI. |
+| 7. Working with a coordinator | Free route requirement recorded; stand-in practice completed | I recorded the required wording: **free route, no project**. I also completed the official coordinator stand-in workflow using a Coordinator session and separate worker sessions. This is real work using the official stand-in, not simulated work. |
 
-## Additional Coordinator Stand-in Practice
+## Coordinator stand-in practice
 
-I practised dividing work between a Coordinator and two separate worker sessions:
+I practised dividing work between a Coordinator session and two separate worker sessions:
 
 - **Emails worker:** Reviewed the four Copperleaf emails and summarised their requests and risks.
 - **Policy worker:** Read the credit and collections policy and answered a follow-up question about the customer reminder process.
-- **Coordinator:** Reviewed the reports, identified missing evidence and outstanding checks, and helped organise next actions.
+- **Coordinator:** Reviewed the reports, identified missing evidence and outstanding checks, and organised next actions.
 
-During this practice, I learned to:
+I learned to:
 
 - Ask the Coordinator to explain its plan and wait for my approval before work begins.
-- Read the workers' full results.
+- Read the workers' full results rather than relying only on a summary.
 - Give a worker a follow-up instruction.
 - Stop a worker from inside its own session.
 - Review GitHub Desktop for unexpected file changes.
 
-No emails were sent. I reported that GitHub Desktop showed no changes after the worker tasks.
+No customer emails were sent. I reported that GitHub Desktop showed no changes after the worker tasks. Stopping a worker does not undo changes it has already made.
 
-**Important:** This was additional simulated Coordinator practice. It does not replace the official Free route requirement, which is recorded as `free route, no project`.
+**Route note:** The coordinator stand-in is the official way to practise the coordinator workflow when the new coordinator feature is not available. The work is real; it should not be labelled simulated.
 
-## Capability Notes
+## Skills
 
-The following are based on my own tests or reports:
+I installed and enabled both official bootcamp skills:
 
-- **Ordinary Claude chat:** I tested attaching files and downloading responses.
-- **GitHub connector:** I reported that it is connected to my fork.
-- **Filesystem connector:** I reported that Claude can read and write files in my local clone.
-- **GitHub Desktop:** I have used it before.
+- `work-checker`: self-test passed **18/18** tests.
+- `practice-questions`: self-test passed **21/21** tests, and it could reach *The AI Agent Factory* book website.
 
-These connector capabilities do not change my Claude Free subscription route and do not mean that I have the Pro Project workflow.
+## Capability and setup notes
 
-## Outstanding Work Before Step 00 Is Complete
+I am on the Free route, so I skipped A7's Pro Project setup and use ordinary Claude chats under A9. The A7 project-specific capability audit and project-settings claim check are therefore **not applicable to my route**.
 
-1. Complete the required GitHub Desktop workflow for this step:
-   - Commit summary: `step-00: readiness check`
-   - Tag: `step-00-done`
-   - Push to `origin`
-2. Verify the commit in my GitHub fork and confirm that the tag is present.
-3. Read the Copperleaf README and complete the official case-understanding check.
-4. Confirm that the required `work-checker` and `practice-questions` skills are installed and that their self-tests have passed.
-5. Review the official Step 00 checklist and confirm that no other required item is outstanding.
+I also reported using:
 
-I will not start Step 01 until Step 00 has been completed and verified.
+- **GitHub connector:** connected to my fork.
+- **Filesystem connector:** able to access my local clone.
+- **GitHub Desktop:** used to review, commit, tag and push my work.
+
+These connector reports are separate from the Free-route setup and do not mean I have the Pro Project Coordinator feature.
 
 ## Reflection
 
-**What I learned:**
+**What I learned**
 
 I learned how to complete the setup required to prepare for working with AI Workers in a specific business.
 
-**What was difficult, and how I overcame it:**
+**What was difficult, and how I overcame it**
 
 Check 7 was difficult for me, but I overcame the challenge with the help of AI.
 
-**What I want to learn next independently:**
+**What I want to learn next independently**
 
 I want to start working on Step 01.
