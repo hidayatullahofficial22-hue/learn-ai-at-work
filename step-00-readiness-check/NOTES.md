@@ -17,9 +17,8 @@ Customer C001's Open invoices: **10,211.79**
 
 ## Copperleaf
 
-Copperleaf is a fictional company. It is a family-owned business and mostly works as a B2B company. It has several products, like cleaning products, cups and many more. It has 45 employees, but three people are very important in it: Amira, Rosa and Ben. Amira is the business owner and decision maker. Rosa is the finance manager, and Ben is the finance controller. He checks invoices, sends follow-up messages, etc. My role here is to provide AI Workers to automate the finance operations in the safest way possible.
+Copperleaf is a fictional company. It is a family-owned business and mostly works as a B2B company. It has several products, like cleaning products, cups and many more. It has 45 employees, but three people are very important in it: Amira, Rosa and Ben. Amira is the business owner and decision maker. Rosa is the finance manager, and Ben is the credit controller. He checks invoices, sends follow-up messages, etc. I am a new person in Copperleaf's finance office. My role is to help with finance work, use AI tools to support tasks, and check AI outputs carefully. I must use human judgment for important decisions and follow company policies.
 
-Correction: Ben is the credit controller.
 
 ## Reflection
 
