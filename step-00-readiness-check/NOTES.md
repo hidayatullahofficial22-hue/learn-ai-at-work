@@ -38,7 +38,7 @@ I learned that when we use AI to support business tasks, humans must verify the 
 
 The difficult part for me was installing and testing the bootcamp skills. I successfully installed both skills, and their self-tests passed: 18/18 tests for work-checker and 21/21 tests for practice-questions.
 
-However, the practice-questions skill could not connect to the book website. It returned an HTTP 403 error, which means access was blocked. The book connection was therefore not successfully verified. I recorded this limitation instead of claiming that it worked.
+However, the practice-questions skill's Python route could not connect to the book website because it returned an HTTP 403 error. A separate web-fetch route successfully loaded the book website's homepage, but I did not verify access to individual lessons. Therefore, full book access was not verified. I recorded this limitation instead of claiming that everything worked.
 
 **What I will learn next on my own**
 
